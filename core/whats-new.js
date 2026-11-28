@@ -1,4 +1,4 @@
-const SUPPORT_URL = "https://ko-fi.com/ahmedadel23545";
+const SUPPORT_URL = "https://buymeacoffee.com/medoadel20y";
 
 // One entry per released version. Add an entry when a version ships; a version without an entry updates silently.
 const WHATS_NEW = {

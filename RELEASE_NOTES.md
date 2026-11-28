@@ -1,4 +1,4 @@
-> Repository support link: [Support on Ko-fi](https://ko-fi.com/ahmedadel23545). This link change has not been released.
+> Repository support link: [Buy Me a Coffee](https://buymeacoffee.com/medoadel20y). This link change has not been released.
 
 # Customization Studio 1.4.0
 
@@ -24,4 +24,4 @@ Download **main.js**, **manifest.json**, and **styles.css** from this release an
 
 Minimum supported Obsidian version: **1.9.0**. Existing profiles and appearance settings are preserved. Do not delete settings, backups, or pending-save journals to update.
 
-Support development, optionally: https://ko-fi.com/ahmedadel23545
+Support development, optionally: https://buymeacoffee.com/medoadel20y

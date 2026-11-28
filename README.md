@@ -177,7 +177,7 @@ Network requests are optional and depend on what you configure:
   and scopes selectors, but does not block resource URLs. Selector scoping
   is not a security sandbox. Imported profiles can contain CSS and image
   URLs, so only import profiles or paste CSS from sources you trust.
-- Opening the optional Ko-fi support link visits that service in
+- Opening the optional Buy Me a Coffee support link visits that service in
   your browser. It is not needed to use the plugin.
 
 The runtime reads its own stylesheet in Obsidian's configuration folder and
@@ -361,7 +361,7 @@ as additional release files.
   no recommendation rules or theme detection, so the UI states that
   suggestions are unavailable rather than inferring a profile.
 - Support is optional through the standard manifest `fundingUrl` link and the
-  Ko-fi button in the What's new dialog. No integration context-menu action
+  Buy Me a Coffee button in the What's new dialog. No integration context-menu action
   is registered because no stable, verified menu hook for the supported plugin
   views was found.
 - Column blur uses a translucent lane surface (capped at 75% effective opacity
@@ -434,11 +434,10 @@ These checks remain necessary before claiming runtime compatibility:
 
 ## Support
 
-<a href="https://ko-fi.com/ahmedadel23545"><img src="assets/kofi-logo.svg" alt="Ko-fi" width="101" height="40"></a>
-
+<a href="https://buymeacoffee.com/medoadel20y"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="40"></a>
 
 If Customization Studio helps you, you can
-[support Ahmed on Ko-fi](https://ko-fi.com/ahmedadel23545).
+[buy Ahmed a coffee](https://buymeacoffee.com/medoadel20y).
 The same destination is available through the plugin details support link,
 the What's new dialog, and GitHub's Sponsor button.
 
